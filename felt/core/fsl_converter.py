@@ -135,7 +135,7 @@ class FslConverter:
         for symbol definitions
         """
         return {
-            'isClickable': False,
+            'isClickable': True,
             'isHoverable': False
         }
 
@@ -1878,7 +1878,7 @@ class FslConverter:
         """
         if not settings.drawLabels or not settings.fieldName:
             return {
-                'label': {"isClickable": False, "isHoverable": False}
+                'label': {"isClickable": True, "isHoverable": False}
             }
 
         if settings.isExpression:
@@ -1890,14 +1890,13 @@ class FslConverter:
                                      'summary': 'expression based label'
                                  })
             return {
-                'label': {"isClickable": False, "isHoverable": False}
+                'label': {"isClickable": True, "isHoverable": False}
             }
 
         converted_format = FslConverter.text_format_to_fsl(
             settings.format(), context
         )
-        # disable clicks
-        converted_format['isClickable'] = False
+        converted_format['isClickable'] = True
         converted_format['isHoverable'] = False
 
         if settings.autoWrapLength > 0:

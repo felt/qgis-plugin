@@ -147,7 +147,7 @@ class FslConversionTest(unittest.TestCase):
               'lineCap': 'square',
               'lineJoin': 'bevel',
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'size': 1}]
         )
@@ -182,7 +182,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 11,
                 'lineCap': 'square',
                 'lineJoin': 'bevel',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -195,7 +195,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 3,
                 'lineCap': 'square',
                 'lineJoin': 'bevel',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -208,7 +208,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 3,
                 'lineCap': 'butt',
                 'lineJoin': 'bevel',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -221,7 +221,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 3,
                 'lineCap': 'round',
                 'lineJoin': 'bevel',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -234,7 +234,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 3,
                 'lineCap': 'round',
                 'lineJoin': 'round',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -247,7 +247,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 3,
                 'lineCap': 'round',
                 'lineJoin': 'miter',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -262,7 +262,7 @@ class FslConversionTest(unittest.TestCase):
                 'lineCap': 'round',
                 'lineJoin': 'miter',
                 'opacity': 0.5,
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -276,7 +276,7 @@ class FslConversionTest(unittest.TestCase):
                 'lineCap': 'round',
                 'lineJoin': 'miter',
                 'dashArray': [2.5, 2],
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -290,7 +290,7 @@ class FslConversionTest(unittest.TestCase):
                 'lineCap': 'round',
                 'lineJoin': 'miter',
                 'dashArray': [0.5, 1.3],
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -304,7 +304,7 @@ class FslConversionTest(unittest.TestCase):
                 'lineCap': 'round',
                 'lineJoin': 'miter',
                 'dashArray': [0.5, 1.3, 2.5, 1.3],
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -318,7 +318,7 @@ class FslConversionTest(unittest.TestCase):
                 'lineCap': 'round',
                 'lineJoin': 'miter',
                 'dashArray': [0.5, 1.3, 0.5, 1.3, 2.5, 1.3],
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -333,7 +333,7 @@ class FslConversionTest(unittest.TestCase):
               'dashArray': [0.5, 1.0, 1.5, 2.0],
               'lineCap': 'round',
               'lineJoin': 'miter',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'size': 3.0}]
         )
@@ -344,7 +344,7 @@ class FslConversionTest(unittest.TestCase):
               'dashArray': [1.8895, 3.779, 5.6685, 7.558],
               'lineCap': 'round',
               'lineJoin': 'miter',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'size': 3.0}]
         )
@@ -359,7 +359,7 @@ class FslConversionTest(unittest.TestCase):
                 'size': 1,
                 'lineCap': 'round',
                 'lineJoin': 'miter',
-                'isClickable': False,
+                'isClickable': True,
                 'isHoverable': False,
             }]
         )
@@ -399,7 +399,7 @@ class FslConversionTest(unittest.TestCase):
               'dashArray': [2.5, 2],
               'lineJoin': 'bevel',
               'strokeColor': 'rgb(255, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 11}]
         )
@@ -413,7 +413,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(0, 255, 0)',
               'lineJoin': 'bevel',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 11}]
         )
@@ -424,7 +424,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(0, 255, 0)',
               'lineJoin': 'bevel',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -435,7 +435,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(0, 255, 0)',
               'lineJoin': 'round',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -446,7 +446,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(0, 255, 0)',
               'lineJoin': 'miter',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -459,7 +459,7 @@ class FslConversionTest(unittest.TestCase):
               'lineJoin': 'miter',
               'opacity': 0.5,
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -471,7 +471,7 @@ class FslConversionTest(unittest.TestCase):
               'dashArray': [2.5, 2],
               'lineJoin': 'miter',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -482,7 +482,7 @@ class FslConversionTest(unittest.TestCase):
               'dashArray': [2.5, 2],
               'lineJoin': 'miter',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5,
               'strokeWidth': 3.0}]
@@ -498,7 +498,7 @@ class FslConversionTest(unittest.TestCase):
               'lineJoin': 'miter',
               'strokeColor': 'rgb(35, 35, 35)',
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -511,7 +511,7 @@ class FslConversionTest(unittest.TestCase):
               'dashArray': [2.5, 2],
               'lineJoin': 'miter',
               'strokeColor': 'rgb(35, 35, 35)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5,
               'strokeWidth': 3.0}]
@@ -538,7 +538,7 @@ class FslConversionTest(unittest.TestCase):
         fill.setColor(QColor(0, 255, 0))
         self.assertEqual(
             FslConverter.shapeburst_fill_to_fsl(fill, conversion_context),
-            [{'color': 'rgb(0, 255, 0)', 'isClickable': False,
+            [{'color': 'rgb(0, 255, 0)', 'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -552,7 +552,7 @@ class FslConversionTest(unittest.TestCase):
         fill.setColor2(QColor(255, 255, 0))
         self.assertEqual(
             FslConverter.shapeburst_fill_to_fsl(fill, conversion_context),
-            [{'color': 'rgb(255, 255, 0)', 'isClickable': False,
+            [{'color': 'rgb(255, 255, 0)', 'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -561,7 +561,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.shapeburst_fill_to_fsl(fill, conversion_context,
                                                 symbol_opacity=0.5),
             [{'color': 'rgb(255, 255, 0)',
-              'opacity': 0.5, 'isClickable': False,
+              'opacity': 0.5, 'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -588,7 +588,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.gradient_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(0, 255, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -603,7 +603,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.gradient_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(255, 255, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -613,7 +613,7 @@ class FslConversionTest(unittest.TestCase):
                                               symbol_opacity=0.5),
             [{'color': 'rgb(255, 255, 0)',
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -651,7 +651,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.line_pattern_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(255, 0, 255)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -661,7 +661,7 @@ class FslConversionTest(unittest.TestCase):
                                                   symbol_opacity=0.5),
             [{'color': 'rgb(255, 0, 255)',
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -685,7 +685,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.svg_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(255, 0, 255)',
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               }]
         )
@@ -695,7 +695,7 @@ class FslConversionTest(unittest.TestCase):
                                          symbol_opacity=0.5),
             [{'color': 'rgb(255, 0, 255)',
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -729,7 +729,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 1}]
         )
@@ -741,7 +741,7 @@ class FslConversionTest(unittest.TestCase):
               'size': 9.5,
               'opacity': 0.5,
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 1}]
         )
@@ -756,7 +756,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'strokeColor': 'rgb(255, 100, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3}]
         )
@@ -769,7 +769,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 24,
               'strokeColor': 'rgb(255, 100, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3}]
         )
@@ -803,7 +803,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 1}]
         )
@@ -815,7 +815,7 @@ class FslConversionTest(unittest.TestCase):
               'size': 9.5,
               'opacity': 0.5,
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 1}]
         )
@@ -830,7 +830,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'strokeColor': 'rgb(255, 100, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3}]
         )
@@ -845,7 +845,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 24,
               'strokeColor': 'rgb(255, 100, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3}]
         )
@@ -856,7 +856,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 34.5,
               'strokeColor': 'rgb(255, 100, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3}]
         )
@@ -884,7 +884,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 1.0}]
         )
@@ -895,7 +895,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)',
               'strokeWidth': 1.0}]
@@ -909,7 +909,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.svg_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(255, 100, 0)',
               'strokeWidth': 3}]
@@ -922,7 +922,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.svg_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 24,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(255, 100, 0)',
               'strokeWidth': 3}]
@@ -950,7 +950,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.font_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)',
               'strokeWidth': 1}]
@@ -962,7 +962,7 @@ class FslConversionTest(unittest.TestCase):
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)',
               'strokeWidth': 1}]
@@ -976,7 +976,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.font_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 9.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(255, 100, 0)',
               'strokeWidth': 3}]
@@ -989,7 +989,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.font_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 24,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(255, 100, 0)',
               'strokeWidth': 3}]
@@ -1031,7 +1031,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.filled_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(0, 255, 0)',
               'size': 4,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -1043,7 +1043,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.filled_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(0, 255, 0)',
               'size': 4,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(35, 35, 35)',
               'strokeWidth': 11}]
@@ -1056,7 +1056,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.filled_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(0, 255, 0)',
               'size': 4,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(35, 35, 35)',
               'strokeWidth': 3.0}]
@@ -1069,7 +1069,7 @@ class FslConversionTest(unittest.TestCase):
               'size': 4,
               'strokeColor': 'rgb(35, 35, 35)',
               'opacity': 0.5,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeWidth': 3.0}]
         )
@@ -1080,7 +1080,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.filled_marker_to_fsl(marker, conversion_context),
             [{'color': 'rgb(0, 255, 0)',
               'size': 2,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgb(35, 35, 35)',
               'strokeWidth': 3.0}]
@@ -1122,7 +1122,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.point_pattern_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -1131,7 +1131,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.point_pattern_fill_to_fsl(fill, conversion_context,
                                                    symbol_opacity=0.5),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5, 'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -1173,7 +1173,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.centroid_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'strokeColor': 'rgba(0, 0, 0, 0)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               }]
         )
@@ -1182,7 +1182,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.centroid_fill_to_fsl(fill, conversion_context,
                                               symbol_opacity=0.5),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
@@ -1224,7 +1224,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.random_marker_fill_to_fsl(fill, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -1233,7 +1233,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.random_marker_fill_to_fsl(fill, conversion_context,
                                                    symbol_opacity=0.5),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5, 'strokeColor': 'rgba(0, 0, 0, 0)'}]
         )
@@ -1275,7 +1275,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.marker_line_to_fsl(line, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'size': 2}]
         )
@@ -1285,7 +1285,7 @@ class FslConversionTest(unittest.TestCase):
                                             symbol_opacity=0.5),
             [{'color': 'rgb(120, 130, 140)',
               'size': 2,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5}]
         )
@@ -1298,7 +1298,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.marker_line_to_fsl(line, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 8,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'dashArray': [8.0, 5.0]
               }]
@@ -1341,7 +1341,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.hashed_line_to_fsl(line, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'size': 1}]
         )
@@ -1351,7 +1351,7 @@ class FslConversionTest(unittest.TestCase):
                                             symbol_opacity=0.5),
             [{'color': 'rgb(120, 130, 140)',
               'size': 1,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5}]
         )
@@ -1367,7 +1367,7 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.hashed_line_to_fsl(line, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
               'size': 11,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'dashArray': [11.0, 2.0]
               }]
@@ -1406,7 +1406,7 @@ class FslConversionTest(unittest.TestCase):
         self.assertEqual(
             FslConverter.arrow_to_fsl(line, conversion_context),
             [{'color': 'rgb(120, 130, 140)',
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'size': 18}]
         )
@@ -1416,7 +1416,7 @@ class FslConversionTest(unittest.TestCase):
                                       symbol_opacity=0.5),
             [{'color': 'rgb(120, 130, 140)',
               'size': 18,
-              'isClickable': False,
+              'isClickable': True,
               'isHoverable': False,
               'opacity': 0.5}]
         )
@@ -1438,7 +1438,7 @@ class FslConversionTest(unittest.TestCase):
              'style': {'color': 'rgb(255, 0, 0)',
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -1452,7 +1452,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
                        'opacity': 0.5,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -1467,13 +1467,13 @@ class FslConversionTest(unittest.TestCase):
             FslConverter.vector_renderer_to_fsl(renderer, conversion_context),
             {'legend': {},
              'style': [{'color': 'rgb(255, 255, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
                         'size': 38},
                        {'color': 'rgb(255, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -1576,7 +1576,7 @@ class FslConversionTest(unittest.TestCase):
              'style': {'color': 'rgb(255, 0, 0)',
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -1590,7 +1590,7 @@ class FslConversionTest(unittest.TestCase):
              'style': {'color': 'rgb(255, 0, 0)',
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple',
@@ -1606,7 +1606,7 @@ class FslConversionTest(unittest.TestCase):
              'style': {'color': 'rgb(255, 0, 0)',
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -1625,7 +1625,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
                        'minZoom': 15,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -1675,7 +1675,7 @@ class FslConversionTest(unittest.TestCase):
              'style': [{'color': ['rgb(255, 0, 0)',
                                   'rgb(255, 255, 0)',
                                   'rgb(255, 255, 255)'],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -1744,13 +1744,13 @@ class FslConversionTest(unittest.TestCase):
                                   'rgb(0, 255, 255)'],
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'size': [19, 23, 26]},
                        {'color': 'rgb(255, 0, 0)',
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'size': 1}
                        ],
@@ -1769,14 +1769,14 @@ class FslConversionTest(unittest.TestCase):
              'style': [{'color': ['rgb(255, 255, 0)',
                                   'rgb(255, 0, 255)',
                                   'rgb(0, 255, 255)'],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
                         'opacity': 0.5,
                         'size': [19, 23, 26]},
                        {'color': 'rgb(255, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -1806,13 +1806,13 @@ class FslConversionTest(unittest.TestCase):
                                   'rgb(255, 0, 255)',
                                   'rgb(0, 255, 255)',
                                   'rgb(100, 100, 100)'],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
                         'size': [19, 23, 26, 11]},
                        {'color': 'rgb(255, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -1850,7 +1850,7 @@ class FslConversionTest(unittest.TestCase):
                         'dashArray': [0.5, 1.3, 0.5, 1.3, 2.5, 1.3],
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'size': [1, 23]}],
              'type': 'categorical'}
@@ -1888,7 +1888,7 @@ class FslConversionTest(unittest.TestCase):
                                         '2': 'second cat'}},
              'style': [{'color': ['rgb(255, 0, 0)', 'rgb(255, 0, 255)'],
                         'strokeColor': 'rgba(0, 0, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         }],
              'type': 'categorical'}
@@ -1926,7 +1926,7 @@ class FslConversionTest(unittest.TestCase):
              'legend': {'displayName': {'1': 'first cat', '2': 'second cat'}},
              'style': [{'color': ['rgb(255, 0, 0)', 'rgb(255, 0, 255)'],
                         'dashArray': [[2.5, 2], [1, 0]],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -1951,7 +1951,7 @@ class FslConversionTest(unittest.TestCase):
              'legend': {'displayName': {'1': 'first cat', '2': 'second cat'}},
              'style': [{'color': ['rgb(255, 0, 255)', 'rgb(255, 0, 0)'],
                         'dashArray': [[1, 0], [2.5, 2]],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -2001,13 +2001,13 @@ class FslConversionTest(unittest.TestCase):
              'style': [{'color': ['rgb(255, 255, 0)',
                                   'rgb(255, 0, 255)',
                                   'rgb(0, 255, 255)'],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
                         'size': [19, 23, 26]},
                        {'color': 'rgb(255, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -2026,14 +2026,14 @@ class FslConversionTest(unittest.TestCase):
              'style': [{'color': ['rgb(255, 255, 0)',
                                   'rgb(255, 0, 255)',
                                   'rgb(0, 255, 255)'],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
                         'opacity': 0.5,
                         'size': [19, 23, 26]},
                        {'color': 'rgb(255, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -2061,13 +2061,13 @@ class FslConversionTest(unittest.TestCase):
              'style': [{'color': ['rgb(255, 255, 0)',
                                   'rgb(255, 0, 255)',
                                   'rgb(0, 255, 255)'],
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
                         'size': [19, 23, 26]},
                        {'color': 'rgb(255, 0, 0)',
-                        'isClickable': False,
+                        'isClickable': True,
                         'isHoverable': False,
                         'lineCap': 'square',
                         'lineJoin': 'bevel',
@@ -2296,13 +2296,13 @@ class FslConversionTest(unittest.TestCase):
         label_settings.drawLabels = False
         self.assertEqual(
             FslConverter.label_settings_to_fsl(label_settings, context),
-            {'label': {'isClickable': False, 'isHoverable': False}}
+            {'label': {'isClickable': True, 'isHoverable': False}}
         )
         label_settings.drawLabels = True
         label_settings.fieldName = ''
         self.assertEqual(
             FslConverter.label_settings_to_fsl(label_settings, context),
-            {'label': {'isClickable': False, 'isHoverable': False}}
+            {'label': {'isClickable': True, 'isHoverable': False}}
         )
 
         # expression labels, unsupported
@@ -2310,7 +2310,7 @@ class FslConversionTest(unittest.TestCase):
         label_settings.isExpression = True
         self.assertEqual(
             FslConverter.label_settings_to_fsl(label_settings, context),
-            {'label': {'isClickable': False, 'isHoverable': False}}
+            {'label': {'isClickable': True, 'isHoverable': False}}
         )
 
         # simple field
@@ -2329,7 +2329,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineHeight': 1.0,
                        'maxZoom': 24,
                        'minZoom': 1,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False}}
         )
 
@@ -2349,7 +2349,7 @@ class FslConversionTest(unittest.TestCase):
                        'maxLineChars': 15,
                        'maxZoom': 24,
                        'minZoom': 1,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False}}
         )
         label_settings.autoWrapLength = 0
@@ -2371,7 +2371,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineHeight': 1.0,
                        'maxZoom': 14,
                        'minZoom': 6,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False}}
         )
 
@@ -2392,7 +2392,7 @@ class FslConversionTest(unittest.TestCase):
              'style': {'color': 'rgb(255, 0, 0)',
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -2406,7 +2406,7 @@ class FslConversionTest(unittest.TestCase):
              'style': {'color': 'rgb(255, 0, 0)',
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -2421,7 +2421,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
                        'opacity': 0.5,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -2438,7 +2438,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
                        'minZoom': 15,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -2452,7 +2452,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineJoin': 'bevel',
                        'minZoom': 15,
                        'maxZoom': 19,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -2465,7 +2465,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineCap': 'square',
                        'lineJoin': 'bevel',
                        'maxZoom': 19,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False,
                        'size': 1},
              'type': 'simple'}
@@ -2514,7 +2514,7 @@ class FslConversionTest(unittest.TestCase):
                        'lineHeight': 1.0,
                        'maxZoom': 24,
                        'minZoom': 1,
-                       'isClickable': False,
+                       'isClickable': True,
                        'isHoverable': False},
              'version': '2.1.1'}
         )

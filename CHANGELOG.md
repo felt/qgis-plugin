@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Layers shared to Felt now show a popup when their features are clicked
+
 ## [3.2.1] - 2026-06-17
 
 - Fix QGIS plugin repository security scan issues blocking release:
