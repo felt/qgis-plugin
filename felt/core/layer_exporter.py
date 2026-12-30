@@ -257,7 +257,7 @@ class LayerExporter(QObject):
                     else:
                         fsl = label_def
             elif fsl:
-                fsl['label'] = {"isClickable": False, "isHoverable": False}
+                fsl['label'] = {"isClickable": True, "isHoverable": False}
         elif isinstance(layer, QgsRasterLayer):
             fsl = FslConverter.raster_layer_to_fsl(
                 layer, conversion_context
